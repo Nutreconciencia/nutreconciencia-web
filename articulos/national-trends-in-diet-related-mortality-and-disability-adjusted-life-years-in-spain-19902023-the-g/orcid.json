@@ -1,7 +1,7 @@
 {
-  "title": "National trends in diet-related mortality and disability-adjusted life years in Spain, 1990–2023: the Global Burden of Disease Study 2023",
+  "title": "National trends in diet-related mortality and disability-adjusted life years in Spain, 1990-2023: the Global Burden of Disease Study 2023.",
   "year": "2026",
-  "journal": "International Journal of Food Sciences and Nutrition",
+  "journal": "International journal of food sciences and nutrition",
   "authors": [
     "José Francisco López-Gil",
     "Miguel López-Moreno",
@@ -16,8 +16,10 @@
   ],
   "doi": "10.1080/09637486.2026.2763604",
   "pmid": "43069555",
-  "abstract": "",
-  "publication_types": [],
+  "abstract": "Suboptimal diet is a major modifiable risk factor for non-communicable diseases (NCDs), but its burden in Spain has not been quantified with Global Burden of Disease (GBD) 2023 estimates. We extracted GBD 2023 estimates of diet-attributable deaths and disability-adjusted life years (DALYs) for 15 dietary risks among adults aged ≥25 years in Spain (1990-2023) and applied joinpoint regression and Das Gupta decomposition. In 2023, 36,954 deaths (95% uncertainty interval [UI] 16,422-55,921) and 800,138 DALYs (350,398-1,121,373) were attributable to diet, representing 9.4% of adult NCD deaths and 6.7% of adult NCD DALYs. The largest contributors were low whole-grain intake (10,365 deaths), high red meat (6,293) and high processed meat intake (4,931). Cardiovascular diseases accounted for most diet-attributable deaths. Age-standardised mortality declined, whereas the number of deaths changed little (+9.0%; 95% UI -6.1 to 43.2) because population growth and ageing offset falling age-specific rates.",
+  "publication_types": [
+    "Journal Article"
+  ],
   "orcid": "0000-0003-0553-6210",
   "orcid_work_id": "235088004"
 }
